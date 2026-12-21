@@ -1,0 +1,64 @@
+{
+ "buffer_m": 10.0,
+ "trees": 962545,
+ "trees_by_layer": {
+  "anlagenbaeume": 527780,
+  "strassenbaeume": 434765
+ },
+ "crown_known_share": 0.6749,
+ "crown_known_share_by_layer": {
+  "anlagenbaeume": 0.6428,
+  "strassenbaeume": 0.7138
+ },
+ "crown_imputed_by": {
+  "known": 649592,
+  "genus_age": 195556,
+  "genus": 117314,
+  "age": 46,
+  "global": 37
+ },
+ "imputation_holdout_mae_m": 2.2,
+ "imputation_holdout_median_crown_m": 7.0,
+ "phk_raw_values": {
+  "weniger g\u00fcnstig": 10267,
+  "ung\u00fcnstig": 4951,
+  "g\u00fcnstig": 937,
+  "sehr ung\u00fcnstig": 640
+ },
+ "heat_values": {
+  "2.0": 1128,
+  "3.0": 605,
+  "1.0": 76,
+  "4.0": 63,
+  "NaN": 14
+ },
+ "playgrounds": 1886,
+ "play_area_m2": 3290054,
+ "canopy_share_all_m2_weighted": 0.239,
+ "canopy_share_median": 0.191,
+ "canopy_share_median_known_only": 0.095,
+ "n_no_tree": 68,
+ "n_low_shade": 579,
+ "n_low_shade_known_only": 958,
+ "n_hot": 668,
+ "n_hot_low_shade": 206,
+ "median_canopy_hot_vs_not": [
+  0.186,
+  0.192
+ ],
+ "kids300_at_low_shade_overlapping": 175063,
+ "kids_lt10_total": 348445,
+ "kids_with_playground_300m": 260511,
+ "kids_nearest_playground_low_shade": 69174,
+ "kids_nearest_playground_low_shade_and_hot": 28443,
+ "canopy_median_by_build_decade": {
+  "1950.0": 0.132,
+  "1960.0": 0.347,
+  "1970.0": 0.3,
+  "1980.0": 0.132,
+  "1990.0": 0.189,
+  "2000.0": 0.156,
+  "2010.0": 0.154,
+  "2020.0": 0.091
+ }
+}
